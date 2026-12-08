@@ -1,0 +1,255 @@
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(20, 22, 32, 0.55);
+  z-index: 1150;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.drawer-panel {
+  width: 100%;
+  max-width: 430px;
+  height: 100%;
+  background: var(--bg-page);
+  box-shadow: var(--shadow-drawer);
+  display: flex;
+  flex-direction: column;
+}
+
+.drawer-header {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.drawer-header__title {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.drawer-header__close {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+}
+
+.drawer-header__close:hover {
+  background: var(--bg-subtle);
+}
+
+.drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.drawer-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 24px;
+  gap: 10px;
+  color: var(--text-secondary);
+}
+
+.drawer-empty__title {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.drawer-empty__btn {
+  margin-top: 8px;
+  border: 1px solid var(--myntra-pink);
+  color: var(--myntra-pink);
+  font-size: 12px;
+  font-weight: 800;
+  padding: 10px 20px;
+  border-radius: var(--radius-xs);
+}
+
+.bag-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-page);
+}
+
+.bag-item__img {
+  width: 80px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: var(--radius-xs);
+  flex-shrink: 0;
+}
+
+.bag-item__info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bag-item__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.bag-item__brand {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.bag-item__remove {
+  color: var(--text-muted);
+  padding: 2px;
+}
+
+.bag-item__remove:hover {
+  color: var(--myntra-pink);
+}
+
+.bag-item__title {
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bag-item__controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.bag-item__size {
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--bg-subtle);
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+}
+
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xs);
+}
+
+.qty-stepper__btn {
+  width: 24px;
+  height: 24px;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qty-stepper__val {
+  min-width: 24px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.bag-item__pricing {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.bag-item__price {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.bag-item__mrp {
+  font-size: 11px;
+  color: var(--text-light);
+  text-decoration: line-through;
+}
+
+.bag-item__disc {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--myntra-orange);
+}
+
+.bag-summary {
+  padding: 16px 20px 20px;
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-footer);
+}
+
+.bag-summary__heading {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.bag-summary__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 7px;
+  color: var(--text-secondary);
+}
+
+.bag-summary__row--savings {
+  color: var(--myntra-green);
+  font-weight: 600;
+}
+
+.bag-summary__total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--text-primary);
+  padding-top: 10px;
+  margin-top: 8px;
+  border-top: 1px solid var(--border-color);
+  margin-bottom: 14px;
+}
+
+.bag-summary__checkout {
+  width: 100%;
+  background: var(--myntra-pink);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  padding: 13px;
+  border-radius: var(--radius-xs);
+}
+
+.bag-summary__checkout:hover {
+  background: var(--myntra-pink-hover);
+}

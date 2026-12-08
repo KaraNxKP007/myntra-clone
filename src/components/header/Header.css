@@ -1,0 +1,228 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--bg-page);
+  box-shadow: var(--shadow-header);
+}
+
+.site-header__bar {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  height: var(--header-height);
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.site-header__left {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 100%;
+}
+
+.site-header__logo-btn {
+  display: flex;
+  align-items: center;
+  padding: 4px 0;
+  flex-shrink: 0;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 4px;
+}
+
+.site-nav__item {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.site-nav__btn {
+  position: relative;
+  height: 100%;
+  padding: 0 14px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.site-nav__btn:hover,
+.site-nav__btn--active {
+  border-bottom-color: var(--nav-accent, var(--myntra-pink));
+}
+
+.site-nav__badge {
+  position: relative;
+  top: -6px;
+  font-size: 9px;
+  font-weight: 800;
+  color: var(--myntra-pink);
+  letter-spacing: 0.4px;
+}
+
+.site-header__search {
+  flex: 1;
+  max-width: 480px;
+  min-width: 220px;
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-subtle);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 0 12px;
+  height: 40px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.site-header__search:focus-within {
+  background-color: var(--bg-page);
+  border-color: var(--border-strong);
+}
+
+.site-header__search-icon {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.site-header__search-input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.site-header__search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.site-header__search-clear {
+  color: var(--text-muted);
+  font-size: 12px;
+  padding: 2px 6px;
+  font-weight: 700;
+}
+
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-shrink: 0;
+}
+
+.header-action {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: var(--text-primary);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 2px;
+}
+
+.header-action:hover {
+  color: var(--myntra-pink);
+}
+
+.header-action__count {
+  position: absolute;
+  top: -2px;
+  right: -7px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  background-color: var(--myntra-pink);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-popover {
+  position: absolute;
+  top: calc(100% + 14px);
+  right: 0;
+  width: 240px;
+  background: var(--bg-page);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-dropdown);
+  padding: 16px;
+  text-align: left;
+  z-index: 1050;
+}
+
+.profile-popover__title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.profile-popover__sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.profile-popover__cta {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xs);
+  color: var(--myntra-pink);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  transition: border-color 0.15s ease;
+}
+
+.profile-popover__cta:hover {
+  border-color: var(--myntra-pink);
+}
+
+@media (max-width: 1120px) {
+  .site-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header__bar {
+    padding: 0 14px;
+    gap: 10px;
+    height: 66px;
+  }
+
+  .site-header__search {
+    min-width: 120px;
+    height: 36px;
+  }
+
+  .site-header__actions {
+    gap: 14px;
+  }
+}

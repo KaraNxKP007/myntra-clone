@@ -1,0 +1,19 @@
+{
+  "name": "myntra-clone",
+  "version": "1.0.0",
+  "description": "Production-structured Myntra e-commerce storefront clone built with React",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
